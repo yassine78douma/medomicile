@@ -57,6 +57,16 @@ body:has(.medical-article__author strong) .medical-article__author strong { colo
 body:has(.medical-article__author strong) .article-tag { color:#0b4ea2; background:#dbeafe; border-color:#a9c9f5; }
 body:has(.medical-article__author strong) .medical-article__disclaimer { margin-top:18px; padding:18px 24px; border:1px solid #c7dcf7; border-radius:14px; }
 body:has(.medical-article__author strong) .site-footer { background:var(--wiame-blue-deep); }
+body.article-detail-page .site-header { position: relative; top: auto; }
+body.article-detail-page .header-inner { direction: ltr; justify-content: space-between; }
+body.article-detail-page .header-inner .brand { order: 1; }
+body.article-detail-page .header-inner .desktop-nav { order: 2; }
+body.article-detail-page .header-inner .header-actions { order: 3; }
+body.article-detail-page .header-inner .phone-link { display: none; }
+body.article-detail-page .site-footer { padding: 52px 20px 90px; background: #032b61; }
+body.article-detail-page .site-footer .footer-grid { width: min(100%, 1180px); grid-template-columns: 1.25fr repeat(4, 1fr); gap: 28px; }
+body.article-detail-page .site-footer .footer-grid p,
+body.article-detail-page .site-footer .footer-grid a { color: #c7d9e9; }
 @media (max-width:700px) {
   body:has(.medical-article__author strong) .medical-article { padding:18px 12px 48px; }
   body:has(.medical-article__author strong) .medical-article__hero,
