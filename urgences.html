@@ -450,21 +450,27 @@
           .formatToParts(new Date())
           .reduce((o, p) => ((o[p.type] = p.value), o), {});
         const date = parts.year + "-" + parts.month + "-" + parts.day;
-        fetch("/data/pharmacies-garde-2026-10-v2.json?v=20261027")
-          .catch(() =>
-            fetch("data/pharmacies-garde-2026-10-v2.json?v=20261027"),
-          )
+        fetch("/data/pharmacies-garde.json")
+          .catch(() => fetch("data/pharmacies-garde.json"))
           .then((r) => r.json())
           .then((data) => {
             const today = new Intl.DateTimeFormat("fr-FR", {
+              timeZone: "Africa/Casablanca",
               weekday: "long",
               day: "numeric",
               month: "long",
               year: "numeric",
             }).format(new Date());
-            const items = (data.duty?.night || [])
-              .filter((p) => date >= p.from && date <= p.to)
-              .slice(0, 2);
+            const inPeriod =
+              (!data.periodStart || date >= data.periodStart) &&
+              (!data.periodEnd || date <= data.periodEnd);
+            const items = inPeriod ? (data.duty?.day || [])
+              .concat(data.duty?.night || [])
+              .filter((p) => p.date === date || (p.date <= date && p.endDate >= date)) : [];
+            if (!items.length) {
+              root.innerHTML = '<p class="verification-state">Garde non confirmée. Consultez l’annuaire des pharmacies.</p>';
+              return;
+            }
             root.innerHTML =
               '<div class="urgent-duty-day"><strong>' +
               today +
@@ -474,9 +480,9 @@
                   (p) =>
                     "<span>" +
                     p.name +
-                    ' <a href="tel:' +
-                    p.phone.replace(/[^0-9+]/g, "") +
-                    '">Appeler</a> <a href="https://www.google.com/maps/search/?api=1&query=' +
+                    ' ' +
+                    p.phone.split(/\s*[/,;|]\s*/).map((phone) => '<a href="tel:' + phone.replace(/[^0-9+]/g, "") + '">Appeler</a>').join(' ') +
+                    ' <a href="https://www.google.com/maps/search/?api=1&query=' +
                     encodeURIComponent(p.name + ", Kénitra") +
                     '" target="_blank" rel="noopener">Itinéraire</a></span>',
                 )
