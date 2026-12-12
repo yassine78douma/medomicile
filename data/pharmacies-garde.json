@@ -1,29 +1,24 @@
 {
   "source": "Affiche officielle du Syndicat Régional des Pharmaciens d'Officine de la ville de Kénitra",
-  "updatedAt": "2026-12-08T09:00:00+01:00",
+  "updatedAt": "2026-12-12T09:00:00+01:00",
   "timezone": "Africa/Casablanca",
-  "periodStart": "2026-12-07",
-  "periodEnd": "2026-12-11",
-  "activeDate": "7 au 11 décembre 2026",
-  "displayDate": "Du lundi 7 au vendredi 11 décembre 2026",
-  "displayDateEn": "Monday, December 7 to Friday, December 11, 2026",
-  "displayDateAr": "من الاثنين 7 إلى الجمعة 11 دجنبر 2026",
-  "title": "Pharmacies de garde à Kénitra - 7 au 11 décembre 2026",
+  "periodStart": "2026-12-12",
+  "periodEnd": "2026-12-13",
+  "activeDate": "12 et 13 décembre 2026",
+  "displayDate": "Samedi 12 et dimanche 13 décembre 2026",
+  "displayDateEn": "Saturday, December 12 and Sunday, December 13, 2026",
+  "displayDateAr": "السبت 12 والأحد 13 دجنبر 2026",
+  "title": "Pharmacies de garde à Kénitra - 12 et 13 décembre 2026",
   "updateFrequency": "official-poster",
-  "note": "Gardes de nuit 24h/24 selon l'affiche officielle. Appelez toujours la pharmacie avant de vous déplacer.",
+  "note": "Gardes 24h/24 selon l'affiche officielle. Appelez toujours la pharmacie avant de vous déplacer.",
   "duty": {
     "day": [],
     "night": [
-      {"id":"pharmacie-al-bassatine","name":"Pharmacie Al Bassatine Al Raissia","nameEn":"Al Bassatine Al Raissia Pharmacy","nameAr":"صيدلية البساتين الرئيسية","phone":"07 01 09 20 32","district":"Fawarat","districtAr":"الفوارات","address":"Lotissement Al Bassatine, près des villas","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Al+Bassatine+Al+Raissia+Fawarat+Kenitra","hours":"Garde 24h/24 - lundi 7 décembre 2026","date":"2026-12-07"},
-      {"id":"pharmacie-louissi","name":"Pharmacie Louissi","nameEn":"Louissi Pharmacy","nameAr":"صيدلية لويسي","phone":"07 66 80 69 21","district":"Bir Rami Sud","districtAr":"بئر الرامي الجنوبية","address":"Lotissement Jnane 5, Bir Rami Sud, près du hammam Habibi","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Louissi+Bir+Rami+Kenitra","hours":"Garde 24h/24 - lundi 7 décembre 2026","date":"2026-12-07"},
-      {"id":"pharmacie-al-hamdou-lillah","name":"Pharmacie Al Hamdou Lillah","nameEn":"Al Hamdou Lillah Pharmacy","nameAr":"صيدلية الحمد لله","phone":"06 42 83 69 19 / 05 37 39 18 77","district":"Fawarat","districtAr":"الفوارات","address":"Lotissement Haj Mansour n°12, secteur S, Fawarat","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Al+Hamdou+Lillah+Fawarat+Kenitra","hours":"Garde 24h/24 - mardi 8 décembre 2026","date":"2026-12-08"},
-      {"id":"pharmacie-al-chifaa","name":"Pharmacie Al Chifaa","nameEn":"Al Chifaa Pharmacy","nameAr":"صيدلية الشفاء","phone":"05 37 35 28 70","district":"Ouled Oujih","districtAr":"أولاد أوجيه","address":"Résidence Iqbal n°44, près de la mosquée Arrahma, immeubles 2000 Sokn","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Al+Chifaa+Ouled+Oujih+Kenitra","hours":"Garde 24h/24 - mardi 8 décembre 2026","date":"2026-12-08"},
-      {"id":"pharmacie-al-moustachfi","name":"Pharmacie Al Moustachfi","nameEn":"Al Moustachfi Pharmacy","nameAr":"صيدلية المستشفى","phone":"05 37 38 10 37","district":"Hay El Fath","districtAr":"حي الفتح","address":"N°4, rue Al Massira, Hay El Fath, entre la 7e intersection et Dar Chabab Rahal El Meskini","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Al+Moustachfi+Hay+El+Fath+Kenitra","hours":"Garde 24h/24 - mercredi 9 décembre 2026","date":"2026-12-09"},
-      {"id":"pharmacie-tarek","name":"Pharmacie Tarek","nameEn":"Tarek Pharmacy","nameAr":"صيدلية طارق","phone":"05 37 36 55 75","district":"Ouled Oujih","districtAr":"أولاد أوجيه","address":"Près de Larak Ouled Oujih et des immeubles Al Manal, quartier Cheikh Saïd","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Tarek+Ouled+Oujih+Kenitra","hours":"Garde 24h/24 - mercredi 9 décembre 2026","date":"2026-12-09"},
-      {"id":"pharmacie-cherkaoui","name":"Pharmacie Cherkaoui","nameEn":"Cherkaoui Pharmacy","nameAr":"صيدلية الشرقاوي","phone":"05 37 39 24 44","district":"Saknia","districtAr":"الساكنية","address":"Rue 29 n°13, près du rond-point Kasbah et de BMCE, Saknia","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Cherkaoui+Saknia+Kenitra","hours":"Garde 24h/24 - jeudi 10 décembre 2026","date":"2026-12-10"},
-      {"id":"pharmacie-ladoumssine","name":"Pharmacie Ladoumssine","nameEn":"Ladoumssine Pharmacy","nameAr":"صيدلية لادوميسيان","phone":"05 37 37 32 53","district":"Kénitra","districtAr":"القنيطرة","address":"Rue Mohammed El Gharbi, en direction du centre de formation des enseignants, Mimosas","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Ladoumssine+Kenitra","hours":"Garde 24h/24 - jeudi 10 décembre 2026","date":"2026-12-10"},
-      {"id":"pharmacie-al-ghafran","name":"Pharmacie Al Ghafran","nameEn":"Al Ghafran Pharmacy","nameAr":"صيدلية الغفران","phone":"05 37 38 53 23","district":"Saknia","districtAr":"الساكنية","address":"Lotissement Al Wifaq 3 n°128, près de la mosquée Al Ghafran","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Al+Ghafran+Saknia+Kenitra","hours":"Garde 24h/24 - vendredi 11 décembre 2026","date":"2026-12-11"},
-      {"id":"pharmacie-lili","name":"Pharmacie Lili","nameEn":"Lili Pharmacy","nameAr":"صيدلية ليلي","phone":"05 37 35 37 13","district":"Kénitra","districtAr":"القنيطرة","address":"B3 n°407, près de la mosquée Al Mostafa, école privée et Dar Arraedat","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Lili+Kenitra","hours":"Garde 24h/24 - vendredi 11 décembre 2026","date":"2026-12-11"}
+      {"id":"pharmacie-la-ville-haute","name":"Pharmacie La Ville Haute","nameEn":"La Ville Haute Pharmacy","nameAr":"صيدلية المدينة العليا","phone":"05 37 37 04 53","district":"Ville Nouvelle","districtAr":"المدينة الجديدة","address":"50 m de Dadiben, à 200 m de la mosquée Chaabi et à 200 m du 1er arrondissement","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+La+Ville+Haute+Kenitra","hours":"Garde 24h/24 - samedi 12 et dimanche 13 décembre 2026","date":"2026-12-12","endDate":"2026-12-13"},
+      {"id":"pharmacie-route-mehdia","name":"Pharmacie Route Mehdia","nameEn":"Route Mehdia Pharmacy","nameAr":"صيدلية طريق مهدية","phone":"05 37 35 54 07","district":"Ouled Oujih","districtAr":"أولاد أوجيه","address":"Lot Azharoune - Diour Siad, à 300 m du cimetière, près de BMCE Banque","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Route+Mehdia+Diour+Siad+Kenitra","hours":"Garde 24h/24 - samedi 12 et dimanche 13 décembre 2026","date":"2026-12-12","endDate":"2026-12-13"},
+      {"id":"pharmacie-lourak","name":"Pharmacie Lourak","nameEn":"Lourak Pharmacy","nameAr":"صيدلية لوراق","phone":"05 37 38 11 44 / 08 08 39 39 56","district":"Medina","districtAr":"المدينة","address":"Rue 164 n°25 - Route Hay Ourida, près du hammam El Jabari","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Lourak+Rue+164+Kenitra","hours":"Garde 24h/24 - samedi 12 et dimanche 13 décembre 2026","date":"2026-12-12","endDate":"2026-12-13"},
+      {"id":"pharmacie-mosquee-al-abrar","name":"Pharmacie Mosquée Al Abrar","nameEn":"Al Abrar Mosque Pharmacy","nameAr":"صيدلية مسجد الأبرار","phone":"05 37 30 75 31","district":"Bir Rami Industrielle","districtAr":"بئر الرامي الصناعية","address":"Bir Rami Sud - Jnane 2, près de la mosquée Al Abrar, en face du cimetière Redouane","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Mosquee+Al+Abrar+Bir+Rami+Kenitra","hours":"Garde 24h/24 - samedi 12 et dimanche 13 décembre 2026","date":"2026-12-12","endDate":"2026-12-13"},
+      {"id":"pharmacie-ammour","name":"Pharmacie Ammour","nameEn":"Ammour Pharmacy","nameAr":"صيدلية عمور","phone":"05 37 39 30 32","district":"Saknia","districtAr":"الساكنية","address":"Double voie - Ouled Arfa, lotissement Al Amal, vers Fawarat, près du café Najma Dahbia","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Ammour+Saknia+Kenitra","hours":"Garde 24h/24 - samedi 12 et dimanche 13 décembre 2026","date":"2026-12-12","endDate":"2026-12-13"}
     ]
   }
 }
