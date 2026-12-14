@@ -1,24 +1,29 @@
 {
   "source": "Affiche officielle du Syndicat Régional des Pharmaciens d'Officine de la ville de Kénitra",
-  "updatedAt": "2026-12-12T09:00:00+01:00",
+  "updatedAt": "2026-12-14T09:00:00+01:00",
   "timezone": "Africa/Casablanca",
-  "periodStart": "2026-12-12",
-  "periodEnd": "2026-12-13",
-  "activeDate": "12 et 13 décembre 2026",
-  "displayDate": "Samedi 12 et dimanche 13 décembre 2026",
-  "displayDateEn": "Saturday, December 12 and Sunday, December 13, 2026",
-  "displayDateAr": "السبت 12 والأحد 13 دجنبر 2026",
-  "title": "Pharmacies de garde à Kénitra - 12 et 13 décembre 2026",
+  "periodStart": "2026-12-14",
+  "periodEnd": "2026-12-18",
+  "activeDate": "Du 14 au 18 décembre 2026",
+  "displayDate": "Lundi 14 au vendredi 18 décembre 2026",
+  "displayDateEn": "Monday, December 14 to Friday, December 18, 2026",
+  "displayDateAr": "من الاثنين 14 إلى الجمعة 18 دجنبر 2026",
+  "title": "Pharmacies de garde à Kénitra - 14 au 18 décembre 2026",
   "updateFrequency": "official-poster",
-  "note": "Gardes 24h/24 selon l'affiche officielle. Appelez toujours la pharmacie avant de vous déplacer.",
+  "note": "Gardes de nuit 24h/24 selon l'affiche officielle. Appelez toujours la pharmacie avant de vous déplacer.",
   "duty": {
     "day": [],
     "night": [
-      {"id":"pharmacie-la-ville-haute","name":"Pharmacie La Ville Haute","nameEn":"La Ville Haute Pharmacy","nameAr":"صيدلية المدينة العليا","phone":"05 37 37 04 53","district":"Ville Nouvelle","districtAr":"المدينة الجديدة","address":"50 m de Dadiben, à 200 m de la mosquée Chaabi et à 200 m du 1er arrondissement","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+La+Ville+Haute+Kenitra","hours":"Garde 24h/24 - samedi 12 et dimanche 13 décembre 2026","date":"2026-12-12","endDate":"2026-12-13"},
-      {"id":"pharmacie-route-mehdia","name":"Pharmacie Route Mehdia","nameEn":"Route Mehdia Pharmacy","nameAr":"صيدلية طريق مهدية","phone":"05 37 35 54 07","district":"Ouled Oujih","districtAr":"أولاد أوجيه","address":"Lot Azharoune - Diour Siad, à 300 m du cimetière, près de BMCE Banque","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Route+Mehdia+Diour+Siad+Kenitra","hours":"Garde 24h/24 - samedi 12 et dimanche 13 décembre 2026","date":"2026-12-12","endDate":"2026-12-13"},
-      {"id":"pharmacie-lourak","name":"Pharmacie Lourak","nameEn":"Lourak Pharmacy","nameAr":"صيدلية لوراق","phone":"05 37 38 11 44 / 08 08 39 39 56","district":"Medina","districtAr":"المدينة","address":"Rue 164 n°25 - Route Hay Ourida, près du hammam El Jabari","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Lourak+Rue+164+Kenitra","hours":"Garde 24h/24 - samedi 12 et dimanche 13 décembre 2026","date":"2026-12-12","endDate":"2026-12-13"},
-      {"id":"pharmacie-mosquee-al-abrar","name":"Pharmacie Mosquée Al Abrar","nameEn":"Al Abrar Mosque Pharmacy","nameAr":"صيدلية مسجد الأبرار","phone":"05 37 30 75 31","district":"Bir Rami Industrielle","districtAr":"بئر الرامي الصناعية","address":"Bir Rami Sud - Jnane 2, près de la mosquée Al Abrar, en face du cimetière Redouane","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Mosquee+Al+Abrar+Bir+Rami+Kenitra","hours":"Garde 24h/24 - samedi 12 et dimanche 13 décembre 2026","date":"2026-12-12","endDate":"2026-12-13"},
-      {"id":"pharmacie-ammour","name":"Pharmacie Ammour","nameEn":"Ammour Pharmacy","nameAr":"صيدلية عمور","phone":"05 37 39 30 32","district":"Saknia","districtAr":"الساكنية","address":"Double voie - Ouled Arfa, lotissement Al Amal, vers Fawarat, près du café Najma Dahbia","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Ammour+Saknia+Kenitra","hours":"Garde 24h/24 - samedi 12 et dimanche 13 décembre 2026","date":"2026-12-12","endDate":"2026-12-13"}
+      {"id":"pharmacie-hopital-idrissi","name":"Pharmacie Hôpital Idrissi","nameEn":"Idrissi Hospital Pharmacy","nameAr":"صيدلية مستشفى الإدريسي","phone":"05 37 37 32 76","district":"Ville Nouvelle","districtAr":"المدينة الجديدة","address":"À côté de l’hôpital Idrissi, quartier Al Ghaba, derrière la grande gare ferroviaire","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Hopital+Idrissi+Kenitra","hours":"Garde de nuit 24h/24 - lundi 14 décembre 2026","date":"2026-12-14","endDate":"2026-12-14"},
+      {"id":"pharmacie-al-bassatine","name":"Pharmacie Al Bassatine","nameEn":"Al Bassatine Pharmacy","nameAr":"صيدلية البساتين","phone":"06 22 06 79 05","district":"Bir Rami Sud","districtAr":"بئر الرامي الجنوبية","address":"Bir Rami Sud - Jnane 3, route double menant au cimetière Redouane, lignes de bus 2 et 7","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Al+Bassatine+Bir+Rami+Kenitra","hours":"Garde de nuit 24h/24 - lundi 14 décembre 2026","date":"2026-12-14","endDate":"2026-12-14"},
+      {"id":"pharmacie-al-massira","name":"Pharmacie Al Massira","nameEn":"Al Massira Pharmacy","nameAr":"صيدلية المسيرة","phone":"05 37 38 06 27","district":"Saknia","districtAr":"الساكنية","address":"Groupe Bahm, à côté de la kissaria Oued Eddahab","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Al+Massira+Oued+Eddahab+Kenitra","hours":"Garde de nuit 24h/24 - mardi 15 décembre 2026","date":"2026-12-15","endDate":"2026-12-15"},
+      {"id":"pharmacie-al-qasr-al-baladi","name":"Pharmacie Al Qasr Al Baladi","nameEn":"Al Qasr Al Baladi Pharmacy","nameAr":"صيدلية القصر البلدي","phone":"05 37 37 13 98","district":"Centre-ville","districtAr":"وسط المدينة","address":"412 avenue Mohamed V, près de Karaj El Herati, à proximité de Roullaks et de la pharmacie Anoual","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Al+Qasr+Al+Baladi+Kenitra","hours":"Garde de nuit 24h/24 - mardi 15 décembre 2026","date":"2026-12-15","endDate":"2026-12-15"},
+      {"id":"pharmacie-al-irchad","name":"Pharmacie Al Irchad","nameEn":"Al Irchad Pharmacy","nameAr":"صيدلية الإرشاد","phone":"05 37 39 29 00","district":"Saknia","districtAr":"الساكنية","address":"Rue Al Massira, route Ain Sebaa, Hay Al Irchad, près de la municipalité","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Al+Irchad+Saknia+Kenitra","hours":"Garde de nuit 24h/24 - mercredi 16 décembre 2026","date":"2026-12-16","endDate":"2026-12-16"},
+      {"id":"pharmacie-youssef","name":"Pharmacie Youssef","nameEn":"Youssef Pharmacy","nameAr":"صيدلية يوسف","phone":"05 37 35 16 05","district":"Ouled Oujih","districtAr":"أولاد أوجيه","address":"Lotissement Ismailia 1777, première entrée du quartier Ismailia, en face de la mosquée Najila","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Youssef+Lotissement+Ismailia+Kenitra","hours":"Garde de nuit 24h/24 - mercredi 16 décembre 2026","date":"2026-12-16","endDate":"2026-12-16"},
+      {"id":"pharmacie-20-aout","name":"Pharmacie 20 Août","nameEn":"20 August Pharmacy","nameAr":"صيدلية 20 غشت","phone":"06 13 30 19 97","district":"Saknia","districtAr":"الساكنية","address":"Groupe Al Wifaq 4, n°545, près de la mosquée connue de Saknia","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+20+Aout+Saknia+Kenitra","hours":"Garde de nuit 24h/24 - jeudi 17 décembre 2026","date":"2026-12-17","endDate":"2026-12-17"},
+      {"id":"pharmacie-al-madrassa","name":"Pharmacie Al Madrassa","nameEn":"Al Madrassa Pharmacy","nameAr":"صيدلية المدرسة","phone":"05 37 35 02 76","district":"Ouled Oujih","districtAr":"أولاد أوجيه","address":"Groupe A n°172, près de la Banque Chaabi","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Al+Madrassa+Ouled+Oujih+Kenitra","hours":"Garde de nuit 24h/24 - jeudi 17 décembre 2026","date":"2026-12-17","endDate":"2026-12-17"},
+      {"id":"pharmacie-touijer","name":"Pharmacie Touijer","nameEn":"Touijer Pharmacy","nameAr":"صيدلية التويجر","phone":"05 37 37 62 43","district":"Khabbazate","districtAr":"الخْبازات","address":"Lot 36 n°20, Bir Anzarane, Khabbazate","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Touijer+Khabbazate+Kenitra","hours":"Garde de nuit 24h/24 - vendredi 18 décembre 2026","date":"2026-12-18","endDate":"2026-12-18"},
+      {"id":"pharmacie-chiboub","name":"Pharmacie Chiboub","nameEn":"Chiboub Pharmacy","nameAr":"صيدلية شبيب","phone":"06 09 27 28 83","district":"Bir Rami Sud","districtAr":"بئر الرامي الجنوبية","address":"Bir Rami Sud - Jnane 4, route double vers le cimetière Redouane, lignes de bus 1, 2 et 7, devant l’Institut spécialisé du transport routier et de la logistique","mapsUrl":"https://www.google.com/maps/search/?api=1&query=Pharmacie+Chiboub+Bir+Rami+Kenitra","hours":"Garde de nuit 24h/24 - vendredi 18 décembre 2026","date":"2026-12-18","endDate":"2026-12-18"}
     ]
   }
 }
