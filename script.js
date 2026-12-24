@@ -2858,7 +2858,7 @@ const renderPharmacies = (data) => {
 const loadPharmacies = async () => {
   if (!pharmacyDutyLists.length && !pharmacyDirectoryList) return;
 
-  const pharmacyDataUrls = ["data/pharmacies-garde.json?v=20261214"];
+  const pharmacyDataUrls = ["data/pharmacies-garde.json?v=20261224"];
 
   try {
     let data = null;
